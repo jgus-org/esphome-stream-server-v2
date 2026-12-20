@@ -51,7 +51,7 @@ binary_sensor:
     stream_server: ss
 ```
 
-Many thank @oxan for the original project.
+Many thanks to @oxan for the original project.
 
 Credit for completing the socket-abstraction - @vallejoyuridamian
 
